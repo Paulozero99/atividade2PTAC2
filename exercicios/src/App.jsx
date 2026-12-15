@@ -1,23 +1,29 @@
-import Notificacao from "./components/Notificacao"
-import SeletorDeTema from "./components/SeletorDeTema"
-import { rotuloDoStatus } from "./utils/statusPedido"
+import Cronometro from "./components/Cronometro"
+import BuscaCep from "./components/BuscaCep"
+import ContadorEfeito from "./components/ContadorEfeito"
+import BotaoTema from "./components/BotaoTema"
+import TextoTema from "./components/TextoTema"
+import AtalhoSalvar from "./components/AtalhoSalvar"
  
 export default function App() {
     return (
         <div>
-            <h2>Exercício 1 - Notificações</h2>
-            <Notificacao mensagens={[]} />
-            <Notificacao mensagens={["Olá"]} />
-            <Notificacao mensagens={["Olá", "Pedido enviado", "Nova mensagem"]} />
+            <h2>Exercício 1 - Cronômetro</h2>
+            <Cronometro />
  
-            <h2>Exercício 2 - Status do pedido</h2>
-            <p>{rotuloDoStatus("entregue")}</p>
-            <p>{rotuloDoStatus("atrasado")}</p>
-            <p>{rotuloDoStatus("em_transito")}</p>
-            <p>{rotuloDoStatus("qualquer_coisa")}</p>
+            <h2>Exercício 2 - Buscar CEP</h2>
+            <BuscaCep />
  
-            <h2>Exercício 3 - Lifting state up</h2>
-            <SeletorDeTema />
+            <h2>Exercício 3 - Contador com useEffect</h2>
+            <ContadorEfeito />
+ 
+            <h2>Exercício 4 - Tema via Observer</h2>
+            <BotaoTema />
+            <TextoTema />
+ 
+            <h2>Exercício 5 - Atalho de teclado</h2>
+            <AtalhoSalvar />
         </div>
     )
 }
+ 
